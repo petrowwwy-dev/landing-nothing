@@ -1,0 +1,55 @@
+@use "../2-tools/mixins" as *;
+
+.c-category {
+  &__images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  &__picture {
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 4px;
+  }
+
+  &__picture > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__title {
+    margin-top: 16px;
+    font: 700 18px/1.4 var(--font-heading);
+  }
+
+  @include mq(tablet) {
+    &__images {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    &__picture:first-child {
+      grid-column: span 2;
+      aspect-ratio: auto;
+    }
+
+    &__images--reverse {
+      .c-category__picture:first-child {
+        grid-column: span 1;
+        aspect-ratio: 1;
+      }
+
+      .c-category__picture:last-child {
+        grid-column: span 2;
+        aspect-ratio: auto;
+      }
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+  }
+}

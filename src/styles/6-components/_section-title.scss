@@ -1,0 +1,13 @@
+@use "../2-tools/mixins" as *;
+
+.c-section-title {
+  font: 700 rem(32)/1 var(--font-heading);
+
+  @include mq(tablet) {
+    font-size: 40px;
+  }
+
+  @include mq(desktop) {
+    font-size: 48px;
+  }
+}

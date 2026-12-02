@@ -1,0 +1,12 @@
+$breakpoints: (tablet: 744px, desktop: 1024px);
+
+:root {
+  --color-text: #292929;
+  --color-white: #fff;
+  --color-field: #f8f8fa;
+  --color-border: #d5d7df;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Space Mono', monospace;
+  --gutter: 20px;
+  --section-space: 96px;
+}

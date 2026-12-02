@@ -1,0 +1,30 @@
+@use "../2-tools/mixins" as *;
+
+.c-categories {
+  padding-block: 96px;
+
+  &__title {
+    max-width: 585px;
+  }
+
+  &__grid {
+    display: grid;
+    gap: 40px;
+    margin-block: 48px 40px;
+  }
+
+  @include mq(tablet) {
+    padding-block: 120px;
+
+    &__grid {
+      gap: 56px;
+      margin-block: 56px;
+    }
+  }
+
+  @include mq(desktop) {
+    &__button {
+      max-width: 324px;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+@use "../2-tools/mixins" as *;
+
+.c-about {
+  &__banner {
+    height: 200px;
+    overflow: hidden;
+  }
+
+  &__picture {
+    display: block;
+    height: 100%;
+  }
+
+  &__picture > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  &__content {
+    display: grid;
+    gap: 24px;
+    padding-top: 48px;
+  }
+
+  &__paragraph {
+    margin-top: 22px;
+  }
+
+  @include mq(tablet) {
+    &__banner {
+      height: 400px;
+    }
+
+    &__content {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding-top: 56px;
+    }
+  }
+
+  @include mq(desktop) {
+    &__banner {
+      height: 460px;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+@use "../2-tools/mixins" as *;
+
+.c-logo {
+  position: relative;
+  display: block;
+  width: 125px;
+  height: 16px;
+  overflow: hidden;
+
+  &__image {
+    position: absolute;
+    width: 110.51%;
+    max-width: none;
+    height: 792%;
+    top: -346%;
+    left: -4.07%;
+  }
+
+  @include mq(tablet) {
+    width: 172px;
+    height: 24px;
+  }
+}

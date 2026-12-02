@@ -1,0 +1,27 @@
+@use "../2-tools/mixins" as *;
+
+.c-products {
+  padding-top: 64px;
+
+  &__grid {
+    display: grid;
+    gap: 40px;
+    margin-top: 48px;
+  }
+
+  @include mq(tablet) {
+    padding-top: 120px;
+
+    &__grid {
+      gap: 56px;
+      margin-top: 56px;
+    }
+  }
+
+  @include mq(desktop) {
+    &__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+  }
+}

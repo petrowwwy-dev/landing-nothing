@@ -1,0 +1,48 @@
+@use "../2-tools/mixins" as *;
+
+.c-contact {
+  padding-block: 104px 64px;
+
+  &__grid {
+    display: grid;
+    gap: 48px;
+    margin-top: 48px;
+  }
+
+  &__details {
+    display: grid;
+    align-content: start;
+    gap: 24px;
+    font-style: normal;
+  }
+
+  &__label {
+    margin-bottom: 8px;
+    color: #9393a3;
+    font: 400 14px/1.4 var(--font-heading);
+  }
+
+  &__link {
+    color: #191919;
+  }
+
+  &__link:hover {
+    text-decoration: underline;
+  }
+
+  @include mq(tablet) {
+    padding-block: 120px 120px;
+
+    &__grid {
+      gap: 80px;
+      margin-top: 56px;
+    }
+  }
+
+  @include mq(desktop) {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@use "../2-tools/mixins" as *;
+
+.c-product {
+  &__picture {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 4px;
+  }
+
+  &__picture > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__picture--phone > img {
+    position: absolute;
+    top: -2.14%;
+    height: 150%;
+    object-fit: fill;
+  }
+
+  &__picture--ear > img {
+    position: absolute;
+    left: -12.4%;
+    width: 128.2%;
+    max-width: none;
+    height: 102.14%;
+    object-fit: fill;
+  }
+
+  &__title {
+    margin-top: 24px;
+    font: 700 18px/1.4 var(--font-heading);
+  }
+
+  &__description {
+    margin-top: 8px;
+  }
+
+  &__price {
+    margin-top: 12px;
+    font: 700 16px/1.4 var(--font-heading);
+  }
+
+  @include mq(desktop) {
+    &__description,
+    &__title,
+    &__price {
+      max-width: 280px;
+    }
+
+    &__intro {
+      display: none;
+    }
+  }
+}

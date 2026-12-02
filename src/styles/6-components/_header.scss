@@ -1,0 +1,73 @@
+@use "../2-tools/mixins" as *;
+
+.c-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+
+  &__actions,
+  &__phone {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  &__toggle {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  &__number,
+  &__burger-hover {
+    display: none;
+  }
+
+  &__toggle:hover &__burger {
+    display: none;
+  }
+
+  &__toggle:hover &__burger-hover {
+    display: block;
+  }
+
+  @include mq(tablet) {
+    &__inner {
+      height: 96px;
+    }
+
+    &__actions {
+      gap: 32px;
+    }
+
+    &__icon {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  @include mq(desktop) {
+    &__phone {
+      position: relative;
+    }
+
+    &__number {
+      position: absolute;
+      right: 40px;
+      white-space: nowrap;
+      font: 700 16px/1 var(--font-heading);
+    }
+
+    &__phone:hover &__number,
+    &__phone:focus-visible &__number {
+      display: block;
+    }
+  }
+}

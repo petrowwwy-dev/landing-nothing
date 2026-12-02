@@ -1,0 +1,15 @@
+@use "../2-tools/mixins" as *;
+
+.o-container {
+  width: calc(100% - 40px);
+  max-width: 1020px;
+  margin-inline: auto;
+
+  @include mq(tablet) {
+    width: calc(100% - 144px);
+  }
+
+  @include mq(desktop) {
+    width: calc(100% - 240px);
+  }
+}
