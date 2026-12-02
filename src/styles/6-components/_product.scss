@@ -33,16 +33,17 @@
 
   &__title {
     margin-top: 24px;
-    font: 700 18px/1.4 var(--font-heading);
+    font: 700 18px / 25px var(--font-heading);
   }
 
   &__description {
     margin-top: 8px;
+    line-height: 22px;
   }
 
   &__price {
     margin-top: 12px;
-    font: 700 16px/1.4 var(--font-heading);
+    font: 700 16px / 22px var(--font-heading);
   }
 
   @include mq(desktop) {

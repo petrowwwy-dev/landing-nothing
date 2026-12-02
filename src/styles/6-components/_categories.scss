@@ -23,6 +23,8 @@
   }
 
   @include mq(desktop) {
+    padding-top: 128px;
+
     &__button {
       max-width: 324px;
     }

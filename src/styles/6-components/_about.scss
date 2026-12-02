@@ -26,6 +26,7 @@
   &__title,
   &__text {
     grid-column: 1 / -1;
+    align-self: start;
   }
 
   &__paragraph {

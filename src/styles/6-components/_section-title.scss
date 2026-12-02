@@ -1,7 +1,11 @@
 @use '../2-tools/mixins' as *;
 
 .c-section-title {
-  font: 700 rem(32) / 1 var(--font-heading);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: rem(32);
+  line-height: 1;
+  align-self: start;
 
   @include mq(tablet) {
     font-size: 40px;
