@@ -4,24 +4,30 @@
   padding-top: 64px;
 
   &__grid {
-    display: grid;
-    gap: 40px;
+    row-gap: 40px;
     margin-top: 48px;
+  }
+
+  &__item {
+    grid-column: 1 / -1;
   }
 
   @include mq(tablet) {
     padding-top: 120px;
 
     &__grid {
-      gap: 56px;
+      row-gap: 56px;
       margin-top: 56px;
     }
   }
 
   @include mq(desktop) {
+    &__item {
+      grid-column: span 4;
+    }
+
     &__grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
+      row-gap: 24px;
     }
   }
 }

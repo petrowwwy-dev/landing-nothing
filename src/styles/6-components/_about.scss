@@ -19,9 +19,13 @@
   }
 
   &__content {
-    display: grid;
-    gap: 24px;
+    row-gap: 24px;
     padding-top: 48px;
+  }
+
+  &__title,
+  &__text {
+    grid-column: 1 / -1;
   }
 
   &__paragraph {
@@ -29,17 +33,26 @@
   }
 
   @include mq(tablet) {
+    &__title,
+    &__text {
+      grid-column: span 3;
+    }
+
     &__banner {
       height: 400px;
     }
 
     &__content {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
       padding-top: 56px;
     }
   }
 
   @include mq(desktop) {
+    &__title,
+    &__text {
+      grid-column: span 6;
+    }
+
     &__banner {
       height: 460px;
     }

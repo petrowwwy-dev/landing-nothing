@@ -4,9 +4,13 @@
   padding-block: 104px 64px;
 
   &__grid {
-    display: grid;
-    gap: 48px;
+    row-gap: 48px;
     margin-top: 48px;
+  }
+
+  &__form,
+  &__details {
+    grid-column: 1 / -1;
   }
 
   &__details {
@@ -34,15 +38,18 @@
     padding-block: 120px;
 
     &__grid {
-      gap: 80px;
+      row-gap: 80px;
       margin-top: 56px;
     }
   }
 
   @include mq(desktop) {
-    &__grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
+    &__form {
+      grid-column: 1 / span 5;
+    }
+
+    &__details {
+      grid-column: 7 / span 6;
     }
   }
 }

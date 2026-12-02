@@ -40,7 +40,7 @@ mixin picture(name, alt, mobile, sizes = '100vw')
       decoding='async'
     )
 mixin product-card(product)
-  article.c-product
+  article.c-product.c-products__item
     +picture(
       product.image,
       product.name,
@@ -55,7 +55,7 @@ mixin product-card(product)
     p.c-product__price= product.price
 mixin category-card(category)
   article.c-category
-    .c-category__images(class=category.reverse ? 'c-category__images--reverse' : '')
+    .o-grid.c-category__images(class=category.reverse ? 'c-category__images--reverse' : '')
       +picture(category.left, category.name, category.mobile + '-mobile-left').c-category__picture
       +picture(category.right, category.name, category.mobile + '-mobile-right').c-category__picture
     h3.c-category__title= category.name

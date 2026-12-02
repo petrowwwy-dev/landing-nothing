@@ -1,0 +1,16 @@
+@use '../2-tools/mixins' as *;
+
+.o-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  column-gap: var(--gutter);
+
+  @include mq(tablet) {
+    --columns: 6;
+    --gutter: 24px;
+  }
+
+  @include mq(desktop) {
+    --columns: 12;
+  }
+}
