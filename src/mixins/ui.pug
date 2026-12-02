@@ -1,30 +1,61 @@
 mixin logo
-  a.c-logo(href="#" aria-label="Nothing home")
-    img.c-logo__image(src="images/logo.png" alt="Nothing" width="190" height="190")
-mixin picture(name, alt, mobile, sizes='100vw')
-  - const data = imageData[name]
-  - const base = 'images/optimized/'
-  - const makeSrcset = (key, format) => imageData[key].widths.map(w => base + key + '-' + w + '.' + format + ' ' + w + 'w').join(', ')
+  a.c-logo(href='#', aria-label='Nothing home')
+    img.c-logo__image(
+      src='images/logo.png',
+      alt='Nothing',
+      width='190',
+      height='190'
+    )
+mixin picture(name, alt, mobile, sizes = '100vw')
+  - const data = imageData[name];
+  - const base = 'images/optimized/';
+  - const makeSrcset = (key, format) => imageData[key].widths.map((w) => base + key + '-' + w + '.' + format + ' ' + w + 'w').join(', ');
   picture&attributes(attributes)
     if mobile
-      source(media="(max-width: 743px)" type="image/avif" srcset=makeSrcset(mobile,'avif') sizes="(min-width: 320px) 45vw, 130px")
-      source(media="(max-width: 743px)" type="image/webp" srcset=makeSrcset(mobile,'webp') sizes="45vw")
-      source(media="(max-width: 743px)" srcset=makeSrcset(mobile,'jpeg') sizes="45vw")
-    source(type="image/avif" srcset=makeSrcset(name,'avif') sizes=sizes)
-    source(type="image/webp" srcset=makeSrcset(name,'webp') sizes=sizes)
-    img.c-image(src=base + name + '-' + data.width + '.jpeg' alt=alt width=data.width height=data.height loading="lazy" decoding="async")
+      source(
+        media='(max-width: 743px)',
+        type='image/avif',
+        srcset=makeSrcset(mobile, 'avif'),
+        sizes='(min-width: 320px) 45vw, 130px'
+      )
+      source(
+        media='(max-width: 743px)',
+        type='image/webp',
+        srcset=makeSrcset(mobile, 'webp'),
+        sizes='45vw'
+      )
+      source(
+        media='(max-width: 743px)',
+        srcset=makeSrcset(mobile, 'jpeg'),
+        sizes='45vw'
+      )
+    source(type='image/avif', srcset=makeSrcset(name, 'avif'), sizes=sizes)
+    source(type='image/webp', srcset=makeSrcset(name, 'webp'), sizes=sizes)
+    img.c-image(
+      src=base + name + '-' + data.width + '.jpeg',
+      alt=alt,
+      width=data.width,
+      height=data.height,
+      loading='lazy',
+      decoding='async'
+    )
 mixin product-card(product)
   article.c-product
-    +picture(product.image,product.name,null,'(min-width: 1260px) 324px, (min-width: 1024px) 33vw, (min-width: 744px) 80vw, calc(100vw - 40px)')(class='c-product__picture c-product__picture--'+product.image)
+    +picture(
+      product.image,
+      product.name,
+      null,
+      '(min-width: 1260px) 324px, (min-width: 1024px) 33vw, (min-width: 744px) 80vw, calc(100vw - 40px)',
+    )(class='c-product__picture c-product__picture--' + product.image)
     h3.c-product__title= product.name
     p.c-product__description
       if product.image === 'phone'
-        span.c-product__intro Designed with instinct, to bring joy back to the everyday. 
+        span.c-product__intro Designed with instinct, to bring joy back to the everyday.
       = product.description
     p.c-product__price= product.price
 mixin category-card(category)
   article.c-category
-    div.c-category__images(class=category.reverse ? 'c-category__images--reverse' : '')
-      +picture(category.left,category.name,category.mobile+'-mobile-left')(class="c-category__picture")
-      +picture(category.right,category.name,category.mobile+'-mobile-right')(class="c-category__picture")
+    .c-category__images(class=category.reverse ? 'c-category__images--reverse' : '')
+      +picture(category.left, category.name, category.mobile + '-mobile-left').c-category__picture
+      +picture(category.right, category.name, category.mobile + '-mobile-right').c-category__picture
     h3.c-category__title= category.name

@@ -1,6 +1,6 @@
-@use "sass:map";
-@use "sass:math";
-@use "../1-settings/tokens" as *;
+@use 'sass:map';
+@use 'sass:math';
+@use '../1-settings/tokens' as *;
 
 @mixin mq($size) {
   @media (min-width: map.get($breakpoints, $size)) {

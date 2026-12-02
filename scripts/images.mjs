@@ -15,11 +15,24 @@ for (const file of await readdir(directory)) {
   for (const w of widths) {
     for (const format of ['avif', 'webp', 'jpeg']) {
       const target = output + '/' + name + '-' + w + '.' + format;
-      await sharp(input).resize({ width: w, withoutEnlargement: true }).flatten({ background: '#e5e6e8' }).toFormat(format).toFile(target);
+      await sharp(input)
+        .resize({ width: w, withoutEnlargement: true })
+        .flatten({ background: '#e5e6e8' })
+        .toFormat(format)
+        .toFile(target);
       sizes[w + '-' + format] = (await stat(target)).size;
     }
   }
-  metadata[name] = { width, height, widths, originalBytes: (await stat(input)).size, sizes };
+  metadata[name] = {
+    width,
+    height,
+    widths,
+    originalBytes: (await stat(input)).size,
+    sizes,
+  };
 }
-await writeFile('src/data/images.pug', '- const imageData = ' + JSON.stringify(metadata) + '\n');
+await writeFile(
+  'src/data/images.pug',
+  '- const imageData = ' + JSON.stringify(metadata) + '\n',
+);
 console.log(JSON.stringify(metadata, null, 2));

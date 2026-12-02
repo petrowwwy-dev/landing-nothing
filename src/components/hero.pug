@@ -2,7 +2,19 @@ section.c-hero
   picture.c-hero__picture
     each item in heroSources
       each format in imageFormats
-        source(media=item.media type='image/' + format srcset=imageData[item.key].widths.map(w => 'images/optimized/' + item.key + '-' + w + '.' + format + ' ' + w + 'w').join(', ') sizes="100vw")
-    img.c-hero__image(src='images/optimized/hero-mobile-' + imageData['hero-mobile'].width + '.jpeg' alt="" width="320" height="568" fetchpriority="high" decoding="async")
-  div.o-container.c-hero__inner
+        source(
+          media=item.media,
+          type='image/' + format,
+          srcset=imageData[item.key].widths.map((w) => 'images/optimized/' + item.key + '-' + w + '.' + format + ' ' + w + 'w').join(', '),
+          sizes='100vw'
+        )
+    img.c-hero__image(
+      src='images/optimized/hero-mobile-' + imageData['hero-mobile'].width + '.jpeg',
+      alt='',
+      width='320',
+      height='568',
+      fetchpriority='high',
+      decoding='async'
+    )
+  .o-container.c-hero__inner
     h1.c-hero__title Bring joy back to the everyday
