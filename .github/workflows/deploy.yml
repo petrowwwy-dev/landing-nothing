@@ -5,6 +5,10 @@ on:
     paths-ignore:
       - 'docs/**'
       - 'README.md'
+      - 'scripts/audit*'
+      - 'scripts/online-audit.mjs'
+      - 'scripts/report-audit.mjs'
+      - '.github/workflows/audit.yml'
   workflow_dispatch:
 permissions:
   contents: read
