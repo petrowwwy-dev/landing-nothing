@@ -4,16 +4,20 @@ header#top.c-header
     .c-header__actions
       a.c-header__phone(href='tel:+12345555555', aria-label='Call Nothing')
         span.c-header__number +1 234 5555-55-55
-        img.c-header__icon(src='images/phone.svg', alt='', width='24', height='24')
+        svg.c-header__icon(aria-hidden='true', width='24', height='24')
+          use(href='images/icons.svg#phone')
       a.c-header__toggle(href='#menu', aria-label='Open menu')
-        img.c-header__icon.c-header__burger(src='images/burger.svg', alt='', width='24', height='24')
-        img.c-header__icon.c-header__burger-hover(src='images/burger-hover.svg', alt='', width='24', height='24')
+        svg.c-header__icon.c-header__burger(aria-hidden='true', width='24', height='24')
+          use(href='images/icons.svg#burger')
+        svg.c-header__icon.c-header__burger-hover(aria-hidden='true', width='24', height='24')
+          use(href='images/icons.svg#burger-hover')
   #menu.c-menu(tabindex='-1')
     .o-container
       .c-menu__header
         +logo
         a.c-header__toggle(href='#top', aria-label='Close menu')
-          img.c-header__icon(src='images/close.svg', alt='', width='24', height='24')
+          svg.c-header__icon(aria-hidden='true', width='24', height='24')
+            use(href='images/icons.svg#close')
       nav(aria-label='Main navigation')
         ul.c-menu__list
           each item in navigation

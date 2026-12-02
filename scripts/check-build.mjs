@@ -16,7 +16,8 @@ for (const url of urls) {
     url
       .replace(/^\/landing-nothing\//, '')
       .replace(/^\.\//, '')
-      .replace(/^\//, ''),
+      .replace(/^\//, '')
+      .split('#')[0],
   );
   await access(file);
 }

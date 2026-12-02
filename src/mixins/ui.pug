@@ -1,10 +1,10 @@
 mixin logo
   a.c-logo(href='#', aria-label='Nothing home')
     img.c-logo__image(
-      src='images/logo.png',
+      src='images/logo.svg',
       alt='Nothing',
-      width='190',
-      height='190'
+      width='172',
+      height='24'
     )
 mixin picture(name, alt, mobile, sizes = '100vw')
   - const data = imageData[name];
@@ -50,7 +50,7 @@ mixin product-card(product)
     h3.c-product__title= product.name
     p.c-product__description
       if product.image === 'phone'
-        span.c-product__intro Designed with instinct, to bring joy back to the everyday.
+        span.c-product__intro= 'Designed with instinct, to bring joy back to the everyday. '
       = product.description
     p.c-product__price= product.price
 mixin category-card(category)

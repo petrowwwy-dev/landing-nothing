@@ -6,6 +6,9 @@ on:
       - '.github/workflows/quality.yml'
       - 'src/**'
       - '.stylelintrc.json'
+concurrency:
+  group: nothing-quality
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
