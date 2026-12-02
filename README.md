@@ -3,7 +3,7 @@
 Варіант 2 — BEM + ITCSS.
 
 - [Макет Figma](https://www.figma.com/design/I0AunI6kKtyvOdilCJ8Dts/BOSE-New-Version--Copy-?node-id=6802-139)
-- [Демо після публікації](https://petrowwwy-dev.github.io/landing-nothing/)
+- [Демо](https://petrowwwy-dev.github.io/landing-nothing/)
 
 ## Запуск
 
@@ -39,4 +39,6 @@ Mobile first; перевикористовуваний об'єкт o-grid з 2 /
 
 Оригінальні ресурси імпортовано з Figma. Sharp генерує AVIF, WebP та JPEG; picture, srcset, sizes, lazy loading, fetchpriority.
 
-Перша production-збірка успішна (https://github.com/petrowwwy-dev/landing-nothing/actions/runs/46986891720). Публікація, лінтери, W3C, PerfectPixel та PageSpeed потребують підтвердження. Скриншоти й результати не вигадані.
+Оригінальний логотип експортовано з Figma у SVG (у вихідному макеті він містить растрову заливку); іконки оптимізовано SVGO та об'єднано у sprite з currentColor.
+
+[Підтверджена попередня збірка та публікація](https://github.com/petrowwwy-dev/landing-nothing/actions/runs/46987456379). [Перевірки коду](https://github.com/petrowwwy-dev/landing-nothing/actions/workflows/quality.yml). [Автоматичний аудит](https://github.com/petrowwwy-dev/landing-nothing/actions/workflows/audit.yml) формує скриншоти сайту, вимірювання геометрії, відповіді W3C та PageSpeed у артефакті verification-evidence. Це не замінює накладання Figma: повні еталонні скриншоти недоступні через ліміт Figma Starter, тому відповідність до 5px та скриншоти накладання ще не підтверджені. Фінальні оцінки W3C/PSI вказуються лише після отримання реальних результатів.

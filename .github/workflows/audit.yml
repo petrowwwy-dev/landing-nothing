@@ -12,8 +12,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: nothing-audit
-  cancel-in-progress: true
+  group: nothing-audit-${{ github.run_id }}
+  cancel-in-progress: false
 jobs:
   audit:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
@@ -30,6 +30,8 @@ jobs:
           npm install --prefix /tmp/nothing-audit playwright
           /tmp/nothing-audit/node_modules/.bin/playwright install --with-deps chromium
       - name: Browser screenshots and measured geometry
+        env:
+          AUDIT_URL: ${{ github.event_name == 'workflow_run' && 'https://petrowwwy-dev.github.io/landing-nothing/' || 'http://127.0.0.1:4173/landing-nothing/' }}
         run: |
           npm run preview -- --host 127.0.0.1 > /tmp/nothing-preview.log 2>&1 &
           for i in {1..30}; do if curl -fsS http://127.0.0.1:4173/landing-nothing/ >/dev/null; then break; fi; sleep 1; done
@@ -37,6 +39,9 @@ jobs:
       - name: W3C and PageSpeed API
         if: github.event_name == 'workflow_run' || github.event_name == 'workflow_dispatch'
         run: node scripts/online-audit.mjs
+      - name: Capture public audit result pages
+        if: github.event_name == 'workflow_run' || github.event_name == 'workflow_dispatch'
+        run: node scripts/audit-screenshots.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
