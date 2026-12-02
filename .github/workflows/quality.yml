@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/quality.yml'
+      - 'src/**'
+      - '.stylelintrc.json'
 permissions:
   contents: write
 jobs:

@@ -1,48 +1,19 @@
-header.c-header
+header#top.c-header
   .o-container.c-header__inner
     +logo
     .c-header__actions
       a.c-header__phone(href='tel:+12345555555', aria-label='Call Nothing')
         span.c-header__number +1 234 5555-55-55
-        img.c-header__icon(
-          src='images/phone.svg',
-          alt='',
-          width='24',
-          height='24'
-        )
-      button.c-header__toggle(
-        type='button',
-        popovertarget='menu',
-        aria-label='Open menu'
-      )
-        img.c-header__icon.c-header__burger(
-          src='images/burger.svg',
-          alt='',
-          width='24',
-          height='24'
-        )
-        img.c-header__icon.c-header__burger-hover(
-          src='images/burger-hover.svg',
-          alt='',
-          width='24',
-          height='24'
-        )
-  #menu.c-menu(popover)
+        img.c-header__icon(src='images/phone.svg', alt='', width='24', height='24')
+      a.c-header__toggle(href='#menu', aria-label='Open menu')
+        img.c-header__icon.c-header__burger(src='images/burger.svg', alt='', width='24', height='24')
+        img.c-header__icon.c-header__burger-hover(src='images/burger-hover.svg', alt='', width='24', height='24')
+  #menu.c-menu(tabindex='-1')
     .o-container
       .c-menu__header
         +logo
-        button.c-header__toggle(
-          type='button',
-          popovertarget='menu',
-          popovertargetaction='hide',
-          aria-label='Close menu'
-        )
-          img.c-header__icon(
-            src='images/close.svg',
-            alt='',
-            width='24',
-            height='24'
-          )
+        a.c-header__toggle(href='#top', aria-label='Close menu')
+          img.c-header__icon(src='images/close.svg', alt='', width='24', height='24')
       nav(aria-label='Main navigation')
         ul.c-menu__list
           each item in navigation

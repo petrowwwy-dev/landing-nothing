@@ -33,7 +33,7 @@ ITCSS: 1-settings (токени), 2-tools (міксини), 3-generic (reset), 4
 | 744           | 72   | 600     | 24     |
 | 1260          | 120  | 1020    | 24     |
 
-Mobile first; CSS Grid для карток та категорій; Flexbox для шапки. Меню через Popover API, форма з HTML-валідацією, без власного JavaScript.
+Mobile first; перевикористовуваний об'єкт o-grid з 2 / 6 / 12 колонками; CSS Grid для карток, категорій, About us та контактів; Flexbox для шапки. Меню через :target, форма з HTML-валідацією, без власного JavaScript.
 
 ## Ресурси та перевірки
 

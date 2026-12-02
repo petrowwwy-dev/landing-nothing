@@ -6,7 +6,7 @@
     display: block;
     overflow: hidden;
     aspect-ratio: 1;
-    border-radius: 4px;
+    border-radius: var(--radius-card);
   }
 
   &__picture > .c-image {

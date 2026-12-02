@@ -4,6 +4,8 @@ footer#contact.o-container.c-contact
     form.c-form.c-contact__form(action='#sent')
       label.u-visually-hidden(for='name') Name
       input#name.c-form__input(
+        type='text',
+        name='name',
         placeholder='Name',
         autocomplete='name',
         required
@@ -11,12 +13,14 @@ footer#contact.o-container.c-contact
       label.u-visually-hidden(for='email') Email
       input#email.c-form__input(
         type='email',
+        name='email',
         placeholder='Email',
         autocomplete='email',
         required
       )
       label.u-visually-hidden(for='message') Message
       textarea#message.c-form__input.c-form__input--message(
+        name='message',
         placeholder='Message',
         required
       )
