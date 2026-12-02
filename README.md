@@ -40,7 +40,7 @@ ITCSS: 1-settings (токени), 2-tools (міксини), 3-generic (reset), 4
 
 Оригінальні ресурси імпортовано з Figma. Sharp генерує AVIF, WebP та JPEG; picture, srcset, sizes, lazy loading, fetchpriority.
 
-Оригінальний логотип експортовано з Figma у SVG (у вихідному макеті він містить растрову заливку); іконки оптимізовано SVGO та об'єднано у sprite з currentColor.
+Для швидкості рендерингу та доступності: оптимізований SVG-логотип на основі оригінального експорту, додаткові ширини AVIF/WebP/JPEG, пряме завантаження потрібних WOFF2, контраст підписів контактів посилено до WCAG AA. Оригінальний логотип експортовано з Figma у SVG (у вихідному макеті він містить растрову заливку); іконки оптимізовано SVGO та об'єднано у sprite з currentColor.
 
 [Підтверджена попередня збірка та публікація](https://github.com/petrowwwy-dev/landing-nothing/actions/runs/46987456379). [Перевірки коду](https://github.com/petrowwwy-dev/landing-nothing/actions/workflows/quality.yml). [Автоматичний аудит](https://github.com/petrowwwy-dev/landing-nothing/actions/workflows/audit.yml) формує скриншоти сайту, вимірювання геометрії, відповіді W3C та PageSpeed у артефакті verification-evidence. Координати контрольних блоків перевірено після виправлень: 320 px — максимум 1,64 px; 744 px — 2 px; 1260 px — 1,09 px. [Фактичний звіт та скриншот W3C](https://github.com/petrowwwy-dev/landing-nothing/actions/runs/46990666656). W3C: 0 помилок, 0 попереджень. PSI API повернув HTTP 429 (ліміт запитів), тому оцінки PSI не підтверджені. [Запустити PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fpetrowwwy-dev.github.io%2Flanding-nothing%2F). Власні накладання підготовлено з отриманих зменшених скриншотів Figma; для додавання PNG у репозиторій потрібне завантаження файлів.
 
