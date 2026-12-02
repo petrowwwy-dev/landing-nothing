@@ -9,20 +9,20 @@
     border-radius: 4px;
   }
 
-  &__picture > img {
+  &__picture > .c-image {
     width: 100%;
     height: 100%;
     object-fit: cover;
   }
 
-  &__picture--phone > img {
+  &__picture--phone > .c-image {
     position: absolute;
     top: -2.14%;
     height: 150%;
     object-fit: fill;
   }
 
-  &__picture--ear > img {
+  &__picture--ear > .c-image {
     position: absolute;
     left: -12.4%;
     width: 128.2%;

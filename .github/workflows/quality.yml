@@ -1,0 +1,48 @@
+name: Verify Nothing quality
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/quality.yml'
+permissions:
+  contents: write
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Format and fix
+        run: |
+          npm run format
+          npx stylelint "src/**/*.scss" --fix
+          npm run format
+          npx stylelint "src/**/*.scss" --fix
+      - run: npm run lint
+      - run: npm run build
+      - name: Check HTML and local resources
+        run: node scripts/check-build.mjs
+      - name: Commit verified formatting
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then git commit -m "style: apply verified formatting"; git push; fi
+      - name: Check Husky hook
+        run: |
+          printf '\n#invalid { color: red !important; }\n' >> src/styles/main.scss
+          git add src/styles/main.scss
+          if git commit -m 'test: invalid styles'; then
+            git reset --hard HEAD~1
+            exit 1
+          fi
+          git restore --staged src/styles/main.scss
+          git restore src/styles/main.scss
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nothing-quality
+          path: dist
