@@ -1,0 +1,30 @@
+name: Lighthouse accessibility and performance
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/lighthouse.yml'
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test actual published page
+        run: |
+          mkdir -p evidence
+          export CHROME_PATH=$(which google-chrome || which chromium)
+          for mode in mobile desktop; do
+            args=()
+            if [ "$mode" = desktop ]; then args+=(--preset=desktop); fi
+            npx --yes lighthouse@12.8.2 'https://petrowwwy-dev.github.io/landing-nothing/' "${args[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output=html --output-path="evidence/$mode" --quiet
+          done
+          node -e 'const fs=require("fs"); for(const mode of ["mobile","desktop"]){const report=JSON.parse(fs.readFileSync("evidence/"+mode+".report.json"));console.log(mode,JSON.stringify(Object.fromEntries(Object.entries(report.categories).map(([key,value])=>[key,Math.round(value.score*100)]))));console.log("failed",JSON.stringify(Object.values(report.audits).filter(a=>a.score!==null&&a.score<0.9&&a.scoreDisplayMode!=="informative").map(a=>({id:a.id,score:a.score,title:a.title}))));}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-reports-not-psi
+          path: evidence
