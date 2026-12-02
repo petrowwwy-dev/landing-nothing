@@ -1,0 +1,783 @@
+{
+  "commit": "38fbb38772a428ef0f444fb74b0879aaf81a58fb",
+  "url": "https://petrowwwy-dev.github.io/landing-nothing/",
+  "published": "https://petrowwwy-dev.github.io/landing-nothing/",
+  "viewports": [
+    {
+      "width": 320,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 4869,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {
+        ".c-hero": {
+          "expected": [
+            0,
+            0,
+            320,
+            568
+          ],
+          "actual": [
+            0,
+            0,
+            320,
+            568
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-hero__title": {
+          "expected": [
+            20,
+            456,
+            280,
+            72
+          ],
+          "actual": [
+            20,
+            456,
+            280,
+            72
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-products .c-section-title": {
+          "expected": [
+            20,
+            632,
+            280,
+            32
+          ],
+          "actual": [
+            20,
+            632,
+            280,
+            32
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-product__picture": {
+          "expected": [
+            20,
+            712,
+            280,
+            280
+          ],
+          "actual": [
+            20,
+            712,
+            280,
+            280
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__title": {
+          "expected": [
+            20,
+            2309,
+            280,
+            96
+          ],
+          "actual": [
+            20,
+            2309,
+            280,
+            96
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-category__picture": {
+          "expected": [
+            20,
+            2453,
+            130,
+            130
+          ],
+          "actual": [
+            20,
+            2453,
+            130,
+            130
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__button": {
+          "expected": [
+            20,
+            3086,
+            280,
+            56
+          ],
+          "actual": [
+            20,
+            3086,
+            280,
+            56
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__banner": {
+          "expected": [
+            0,
+            3238,
+            320,
+            200
+          ],
+          "actual": [
+            0,
+            3238,
+            320,
+            200
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__title": {
+          "expected": [
+            20,
+            3486,
+            280,
+            32
+          ],
+          "actual": [
+            20,
+            3486,
+            280,
+            32
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-contact .c-section-title": {
+          "expected": [
+            20,
+            4069,
+            280,
+            32
+          ],
+          "actual": [
+            20,
+            4070.64,
+            280,
+            32
+          ],
+          "delta": [
+            0,
+            1.64,
+            0,
+            0
+          ]
+        },
+        ".c-form__input": {
+          "expected": [
+            20,
+            4149,
+            280,
+            48
+          ],
+          "actual": [
+            20,
+            4150.64,
+            280,
+            48
+          ],
+          "delta": [
+            0,
+            1.64,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "width": 375,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 5006,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {}
+    },
+    {
+      "width": 744,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 6753,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {
+        ".c-hero": {
+          "expected": [
+            0,
+            0,
+            744,
+            993
+          ],
+          "actual": [
+            0,
+            0,
+            744,
+            993
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-hero__title": {
+          "expected": [
+            72,
+            832,
+            392,
+            96
+          ],
+          "actual": [
+            72,
+            832,
+            392,
+            96
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-products .c-section-title": {
+          "expected": [
+            72,
+            1113,
+            null,
+            40
+          ],
+          "actual": [
+            72,
+            1113,
+            600,
+            40
+          ],
+          "delta": [
+            0,
+            0,
+            null,
+            0
+          ]
+        },
+        ".c-product__picture": {
+          "expected": [
+            72,
+            1209,
+            600,
+            600
+          ],
+          "actual": [
+            72,
+            1209,
+            600,
+            600
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__title": {
+          "expected": [
+            72,
+            3668,
+            null,
+            80
+          ],
+          "actual": [
+            72,
+            3668,
+            585,
+            80
+          ],
+          "delta": [
+            0,
+            0,
+            null,
+            0
+          ]
+        },
+        ".c-category__picture": {
+          "expected": [
+            72,
+            3804,
+            392,
+            184
+          ],
+          "actual": [
+            72,
+            3804,
+            392,
+            184
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__button": {
+          "expected": [
+            72,
+            4674,
+            600,
+            56
+          ],
+          "actual": [
+            72,
+            4674,
+            600,
+            56
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__banner": {
+          "expected": [
+            0,
+            4850,
+            744,
+            400
+          ],
+          "actual": [
+            0,
+            4850,
+            744,
+            400
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__title": {
+          "expected": [
+            73,
+            5306,
+            287,
+            40
+          ],
+          "actual": [
+            72,
+            5306,
+            288,
+            40
+          ],
+          "delta": [
+            -1,
+            0,
+            1,
+            0
+          ]
+        },
+        ".c-contact .c-section-title": {
+          "expected": [
+            74,
+            5849,
+            null,
+            40
+          ],
+          "actual": [
+            72,
+            5850.64,
+            600,
+            40
+          ],
+          "delta": [
+            -2,
+            1.64,
+            null,
+            0
+          ]
+        },
+        ".c-form__input": {
+          "expected": [
+            74,
+            5945,
+            600,
+            48
+          ],
+          "actual": [
+            72,
+            5946.64,
+            600,
+            48
+          ],
+          "delta": [
+            -2,
+            1.64,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "width": 900,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 7310,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {}
+    },
+    {
+      "width": 1024,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 4482,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {}
+    },
+    {
+      "width": 1260,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 4685,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {
+        ".c-hero": {
+          "expected": [
+            0,
+            0,
+            1260,
+            720
+          ],
+          "actual": [
+            0,
+            0,
+            1260,
+            720
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-hero__title": {
+          "expected": [
+            120,
+            516,
+            498,
+            112
+          ],
+          "actual": [
+            120,
+            516,
+            498,
+            112
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-products .c-section-title": {
+          "expected": [
+            120,
+            840,
+            null,
+            48
+          ],
+          "actual": [
+            120,
+            840,
+            1020,
+            48
+          ],
+          "delta": [
+            0,
+            0,
+            null,
+            0
+          ]
+        },
+        ".c-product__picture": {
+          "expected": [
+            120,
+            944,
+            324,
+            324
+          ],
+          "actual": [
+            120,
+            944,
+            324,
+            324
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__title": {
+          "expected": [
+            120,
+            1575,
+            585,
+            96
+          ],
+          "actual": [
+            120,
+            1575,
+            585,
+            96
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-category__picture": {
+          "expected": [
+            120,
+            1727,
+            672,
+            324
+          ],
+          "actual": [
+            120,
+            1727,
+            672,
+            324
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-categories__button": {
+          "expected": [
+            120,
+            3017,
+            324,
+            56
+          ],
+          "actual": [
+            120,
+            3017,
+            324,
+            56
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__banner": {
+          "expected": [
+            0,
+            3193,
+            1260,
+            460
+          ],
+          "actual": [
+            0,
+            3193,
+            1260,
+            460
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-about__title": {
+          "expected": [
+            120,
+            3709,
+            498,
+            48
+          ],
+          "actual": [
+            120,
+            3709,
+            498,
+            48
+          ],
+          "delta": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        ".c-contact .c-section-title": {
+          "expected": [
+            120,
+            4098,
+            null,
+            48
+          ],
+          "actual": [
+            120,
+            4096.91,
+            1020,
+            48
+          ],
+          "delta": [
+            0,
+            -1.09,
+            null,
+            0
+          ]
+        },
+        ".c-form__input": {
+          "expected": [
+            120,
+            4202,
+            411,
+            48
+          ],
+          "actual": [
+            120,
+            4200.91,
+            411,
+            48
+          ],
+          "delta": [
+            0,
+            -1.09,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "width": 1920,
+      "menu": true,
+      "closed": true,
+      "failed": [],
+      "overflow": false,
+      "pageHeight": 4685,
+      "brokenImages": [],
+      "fonts": [
+        "Space Grotesk",
+        "Space Grotesk",
+        "Space Mono"
+      ],
+      "result": {}
+    }
+  ],
+  "form": {
+    "invalidEmpty": true,
+    "names": [
+      "name",
+      "email",
+      "message"
+    ]
+  }
+}

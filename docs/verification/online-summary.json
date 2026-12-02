@@ -1,0 +1,20 @@
+{
+  "url": "https://petrowwwy-dev.github.io/landing-nothing/",
+  "results": {
+    "psi-desktop": {
+      "status": 429,
+      "scores": {},
+      "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+    },
+    "psi-mobile": {
+      "status": 429,
+      "scores": {},
+      "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+    },
+    "w3c": {
+      "status": 200,
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}
