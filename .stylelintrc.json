@@ -1,7 +1,5 @@
 {
-  "extends": [
-    "stylelint-config-standard-scss"
-  ],
+  "extends": ["stylelint-config-standard-scss"],
   "rules": {
     "selector-class-pattern": [
       "^(?:[ocu]-)[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
@@ -15,9 +13,7 @@
   },
   "overrides": [
     {
-      "files": [
-        "src/styles/7-utilities/**/*.scss"
-      ],
+      "files": ["src/styles/7-utilities/**/*.scss"],
       "rules": {
         "declaration-no-important": null
       }
