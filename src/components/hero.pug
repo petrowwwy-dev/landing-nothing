@@ -1,7 +1,8 @@
 section.c-hero
   picture.c-hero__picture
-    source(media="(min-width: 1024px)" srcset="/images/hero-desktop.png")
-    source(media="(min-width: 744px)" srcset="/images/hero-tablet.png")
-    img.c-hero__image(src="/images/hero-mobile.png" alt="" width="320" height="568" fetchpriority="high")
+    each item in [{key:'hero-desktop',media:'(min-width: 1024px)'},{key:'hero-tablet',media:'(min-width: 744px)'},{key:'hero-mobile',media:'(max-width: 743px)'}]
+      each format in ['avif','webp','jpeg']
+        source(media=item.media type='image/' + format srcset=imageData[item.key].widths.map(w => 'images/optimized/' + item.key + '-' + w + '.' + format + ' ' + w + 'w').join(', ') sizes="100vw")
+    img.c-hero__image(src='images/optimized/hero-mobile-' + imageData['hero-mobile'].width + '.jpeg' alt="" width="320" height="568" fetchpriority="high" decoding="async")
   div.o-container.c-hero__inner
     h1.c-hero__title Bring joy back to the everyday

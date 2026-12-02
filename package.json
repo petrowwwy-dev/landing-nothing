@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && node scripts/finalize.mjs",
+    "dev": "npm run images && vite",
+    "build": "npm run images && vite build && node scripts/finalize.mjs",
     "preview": "vite preview",
     "format": "prettier --write .",
     "lint": "npm run lint:styles && npm run lint:format",

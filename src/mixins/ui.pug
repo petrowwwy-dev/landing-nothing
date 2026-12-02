@@ -1,11 +1,18 @@
 mixin logo
   a.c-logo(href="#" aria-label="Nothing home")
-    img.c-logo__image(src="/images/logo.png" alt="Nothing" width="190" height="190")
+    img.c-logo__image(src="images/logo.png" alt="Nothing" width="190" height="190")
 mixin picture(name, alt, mobile)
+  - const data = imageData[name]
+  - const base = 'images/optimized/'
+  - const makeSrcset = (key, format) => imageData[key].widths.map(w => base + key + '-' + w + '.' + format + ' ' + w + 'w').join(', ')
   picture&attributes(attributes)
     if mobile
-      source(media="(max-width: 743px)" srcset='/images/' + mobile + '.png')
-    img(src='/images/' + name + '.png' alt=alt loading="lazy" decoding="async")
+      source(media="(max-width: 743px)" type="image/avif" srcset=makeSrcset(mobile,'avif') sizes="(min-width: 320px) 45vw, 130px")
+      source(media="(max-width: 743px)" type="image/webp" srcset=makeSrcset(mobile,'webp') sizes="45vw")
+      source(media="(max-width: 743px)" srcset=makeSrcset(mobile,'jpeg') sizes="45vw")
+    source(type="image/avif" srcset=makeSrcset(name,'avif') sizes="(min-width: 1260px) 672px, 100vw")
+    source(type="image/webp" srcset=makeSrcset(name,'webp') sizes="(min-width: 1260px) 672px, 100vw")
+    img(src=base + name + '-' + data.width + '.jpeg' alt=alt width=data.width height=data.height loading="lazy" decoding="async")
 mixin product-card(product)
   article.c-product
     +picture(product.image,product.name)(class='c-product__picture c-product__picture--'+product.image)
