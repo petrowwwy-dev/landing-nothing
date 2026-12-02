@@ -1,5 +1,26 @@
-footer.footer
-    .footer-outer
-        .footer-inner
-            include logo
-            h4 Приєднуйся і живи зі мною у світі солодощів!
+footer.o-container.c-contact(id="contact")
+  h2.c-section-title Contact us
+  div.c-contact__grid
+    form.c-form(action="#sent")
+      label.u-visually-hidden(for="name") Name
+      input.c-form__input(id="name" placeholder="Name" autocomplete="name" required)
+      label.u-visually-hidden(for="email") Email
+      input.c-form__input(id="email" type="email" placeholder="Email" autocomplete="email" required)
+      label.u-visually-hidden(for="message") Message
+      textarea.c-form__input.c-form__input--message(id="message" placeholder="Message" required)
+      button.c-button.c-form__button(type="submit") Send
+      p.c-form__success(id="sent" role="status") Thank you! This is a demo; no message was sent.
+    address.c-contact__details
+      div.c-contact__item
+        p.c-contact__label Phone
+        a.c-contact__link(href="tel:+12345555555") +1 234 5555-55-55
+      div.c-contact__item
+        p.c-contact__label Email
+        a.c-contact__link(href="mailto:hello@nothing.com") hello@nothing.com
+      div.c-contact__item
+        p.c-contact__label Address
+        a.c-contact__link(href="https://maps.google.com/?q=400+first+ave+Minneapolis+MN+55401") 400 first ave.
+          br
+          | suite 700
+          br
+          | Minneapolis, MN 55401

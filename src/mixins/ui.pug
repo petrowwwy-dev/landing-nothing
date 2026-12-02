@@ -1,0 +1,23 @@
+mixin logo
+  a.c-logo(href="#" aria-label="Nothing home")
+    img.c-logo__image(src="/images/logo.png" alt="Nothing" width="190" height="190")
+mixin picture(name, alt, mobile)
+  picture&attributes(attributes)
+    if mobile
+      source(media="(max-width: 743px)" srcset='/images/' + mobile + '.png')
+    img(src='/images/' + name + '.png' alt=alt loading="lazy" decoding="async")
+mixin product-card(product)
+  article.c-product
+    +picture(product.image,product.name)(class='c-product__picture c-product__picture--'+product.image)
+    h3.c-product__title= product.name
+    p.c-product__description
+      if product.image === 'phone'
+        span.c-product__intro Designed with instinct, to bring joy back to the everyday. 
+      = product.description
+    p.c-product__price= product.price
+mixin category-card(category)
+  article.c-category
+    div.c-category__images(class=category.reverse ? 'c-category__images--reverse' : '')
+      +picture(category.left,category.name,category.mobile+'-mobile-left')(class="c-category__picture")
+      +picture(category.right,category.name,category.mobile+'-mobile-right')(class="c-category__picture")
+    h3.c-category__title= category.name
