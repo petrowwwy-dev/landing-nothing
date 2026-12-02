@@ -47,14 +47,20 @@
   }
 
   @include mq(desktop) {
-    &__picture:first-child,
-    &__images--reverse &__picture:last-child {
+    &__picture:first-child {
       grid-column: span 8;
     }
 
-    &__picture:last-child,
+    &__picture:last-child {
+      grid-column: span 4;
+    }
+
     &__images--reverse &__picture:first-child {
       grid-column: span 4;
+    }
+
+    &__images--reverse &__picture:last-child {
+      grid-column: span 8;
     }
   }
 }
