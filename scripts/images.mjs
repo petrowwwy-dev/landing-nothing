@@ -15,7 +15,7 @@ await writeFile(
     '"/></svg>',
 );
 for (const file of await readdir(directory)) {
-  if (!file.endsWith('.png') || file === 'logo.png') continue;
+  if (!file.endsWith('.png')) continue;
   const name = file.slice(0, -4);
   const input = directory + '/' + file;
   const { width, height } = await sharp(input).metadata();

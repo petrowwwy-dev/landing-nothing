@@ -6,6 +6,12 @@ on:
       - '.github/workflows/quality.yml'
       - 'src/**'
       - '.stylelintrc.json'
+      - 'scripts/**'
+      - 'public/**'
+      - 'package*.json'
+      - 'README.md'
+      - '.prettierignore'
+      - '.gitignore'
 concurrency:
   group: nothing-quality
   cancel-in-progress: true

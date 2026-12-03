@@ -24,6 +24,4 @@ dist-ssr
 *.sw?
 
 /public/images/optimized/
-
-/public/images/optimized/
 /src/data/images.pug
